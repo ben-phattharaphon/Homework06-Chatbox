@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.chatbox {
+   border: 1px solid white;
+   background-color: paleturquoise;
+   width: 400px;
+   height: 550px;
+   margin-top: 10px;
+   margin-inline: auto;
+   font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+   position: relative;
+}
+
+.navbar {
+  background-color:#DD5F74;;
+  padding: 14px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+.chname {
+  font-size: 18px;
+}
+
+.bnpf {
+  background-color:#DD5F74;
+  border: 1px solid #DD5F74;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  right: 14px;
+  top: 4px;
+}
+
+.bn1 {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+}
+.bnpf1 {
+  border: 1px solid paleturquoise;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+}
+
+.bnleft {
+  border: 1px solid #DD895F;
+  border-radius: 12px;
+  background-color: #DD895F;
+  margin: 6px;
+  padding: 6px;
+}
+
+.koa1 {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  padding: 10px;
+
+}
+
+.karg1 {
+  border: 1px solid paleturquoise;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+}
+
+.koaright {
+  border: 1px solid paleturquoise;
+  border-radius: 12px;
+  background-color: #DD5FB3;
+  margin: 6px;
+  padding: 6px;
+}
+.koa2 {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  padding: 10px;
+
+}
+
+.karg2 {
+  border: 1px solid paleturquoise;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+}
+
+.koaright2 {
+  border: 1px solid paleturquoise;
+  border-radius: 12px;
+  background-color: #DD5FB3;
+  margin: 6px;
+  padding: 6px;
+}
+
+.message {
+  display: flex;
+  position: absolute;
+  bottom: 0;
+}
+.box {
+  width: 370px;
+  padding-inline: 5px;
+}
+
+.fa-paper-plane {
+  width: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8px;
+}
+
+
+
